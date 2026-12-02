@@ -1,22 +1,22 @@
 class Ascot < Formula
   desc "Type checker and code intelligence engine for InterSystems ObjectScript"
   homepage "https://github.com/intersystems-community/ascot"
-  version "0.7.0"
+  version "0.8.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
-    url "https://github.com/intersystems-community/ascot/releases/download/v0.7.0/ascot-cli-universal-apple-darwin.tar.gz"
-    sha256 "43f0cc92da3b9bb9065dd13eaa0375685d0dfa0750b45dab5ba9b49d71f98ccc"
+    url "https://github.com/intersystems-community/ascot/releases/download/v0.8.0/ascot-cli-universal-apple-darwin.tar.gz"
+    sha256 "d03c0c64e9a822055ec90a3d92a8f1750d60f8e5cfb0fc7bd9974d78d8b1091d"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/intersystems-community/ascot/releases/download/v0.7.0/ascot-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "97f833bbc083c8f298ce1d5c0d71d6eb055f447713d2d0f4cdbc52d31ce49a87"
+      url "https://github.com/intersystems-community/ascot/releases/download/v0.8.0/ascot-cli-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "fee73c5caa527789b21e1afaace61044c5943c0960f138689f9e504f3b9f5bf5"
     end
     on_arm do
-      url "https://github.com/intersystems-community/ascot/releases/download/v0.7.0/ascot-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "678aa82e5cd9d7c0740279e058283d7a0663fb3b06282423394b6c53cae15f8a"
+      url "https://github.com/intersystems-community/ascot/releases/download/v0.8.0/ascot-cli-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "291a1aa7e13a4f95e2656a01d10909a84e1bf0a22631298caf3da09806b7e957"
     end
   end
 
@@ -25,6 +25,6 @@ class Ascot < Formula
   end
 
   test do
-    assert_match "ascot 0.7.0", shell_output("#{bin}/ascot --version")
+    assert_match "ascot 0.8.0", shell_output("#{bin}/ascot --version")
   end
 end
